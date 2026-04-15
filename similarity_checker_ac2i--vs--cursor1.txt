@@ -1,0 +1,19 @@
+Similarity Checker: ac2i vs cursor1
+===================================================
+task5> Changed Lines : 46 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task8> Changed Lines : 60 vs 348; Matched lines: 16; Similarity Ratio: 0.0453257790368272
+task11> Changed Lines : 374 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task6> Changed Lines : 367 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task7> Changed Lines : 52 vs 53; Matched lines: 19; Similarity Ratio: 0.3333333333333333
+task14> Changed Lines : 199 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task13> Changed Lines : 67 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task4> Changed Lines : 168 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task12> Changed Lines : 148 vs 1083; Matched lines: 53; Similarity Ratio: 0.04884792626728111
+task16> Changed Lines : 678 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task3> Changed Lines : 446 vs 480; Matched lines: 297; Similarity Ratio: 0.6161825726141079
+task20> Changed Lines : 29 vs 191; Matched lines: 5; Similarity Ratio: 0.02617801047120419
+task15> Changed Lines : 271 vs 211; Matched lines: 138; Similarity Ratio: 0.5092250922509225
+task1> Changed Lines : 119 vs 68; Matched lines: 12; Similarity Ratio: 0.08888888888888889
+task10> Changed Lines : 172 vs 196; Matched lines: 87; Similarity Ratio: 0.3972602739726027
+task19> Changed Lines : 445 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task2> Changed Lines : 104 vs 103; Matched lines: 74; Similarity Ratio: 0.7115384615384616

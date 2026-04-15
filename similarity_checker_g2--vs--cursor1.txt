@@ -1,0 +1,18 @@
+Similarity Checker: g2 vs cursor1
+===================================================
+task5> Changed Lines : 90 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task8> Changed Lines : 0 vs 348; Matched lines: 0; Similarity Ratio: 0.0
+task11> Changed Lines : 0 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task6> Changed Lines : 0 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task7> Changed Lines : 58 vs 53; Matched lines: 11; Similarity Ratio: 0.12222222222222222
+task14> Changed Lines : 0 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task13> Changed Lines : 0 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task4> Changed Lines : 0 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task12> Changed Lines : 33 vs 1083; Matched lines: 12; Similarity Ratio: 0.01107011070110701
+task16> Changed Lines : 4 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task3> Changed Lines : 221 vs 480; Matched lines: 217; Similarity Ratio: 0.45208333333333334
+task20> Changed Lines : 0 vs 191; Matched lines: 0; Similarity Ratio: 0.0
+task15> Changed Lines : 248 vs 211; Matched lines: 154; Similarity Ratio: 0.6209677419354839
+task10> Changed Lines : 20 vs 196; Matched lines: 20; Similarity Ratio: 0.10204081632653061
+task19> Changed Lines : 284 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task2> Changed Lines : 102 vs 103; Matched lines: 76; Similarity Ratio: 0.7378640776699029

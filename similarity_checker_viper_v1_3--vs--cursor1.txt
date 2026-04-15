@@ -1,0 +1,19 @@
+Similarity Checker: viper_v1_3 vs cursor1
+===================================================
+task5> Changed Lines : 0 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task8> Changed Lines : 0 vs 348; Matched lines: 0; Similarity Ratio: 0.0
+task11> Changed Lines : 0 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task6> Changed Lines : 0 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task7> Changed Lines : 0 vs 53; Matched lines: 0; Similarity Ratio: 0.0
+task14> Changed Lines : 0 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task13> Changed Lines : 0 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task4> Changed Lines : 0 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task12> Changed Lines : 0 vs 1083; Matched lines: 0; Similarity Ratio: 0.0
+task16> Changed Lines : 0 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task3> Changed Lines : 0 vs 480; Matched lines: 0; Similarity Ratio: 0.0
+task20> Changed Lines : 0 vs 191; Matched lines: 0; Similarity Ratio: 0.0
+task15> Changed Lines : 0 vs 211; Matched lines: 0; Similarity Ratio: 0.0
+task1> Changed Lines : 0 vs 68; Matched lines: 0; Similarity Ratio: 0.0
+task10> Changed Lines : 0 vs 196; Matched lines: 0; Similarity Ratio: 0.0
+task19> Changed Lines : 0 vs 0; Matched lines: 0; Similarity Ratio: 0.0
+task2> Changed Lines : 0 vs 103; Matched lines: 0; Similarity Ratio: 0.0

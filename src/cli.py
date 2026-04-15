@@ -98,7 +98,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
     _add_shared_args(validate)
     _add_solver_args(validate)
-    validate.set_defaults(agent_timeout=1800, docker_solver_max_output_bytes=100000000)
+    validate.set_defaults(agent_timeout=80, docker_solver_max_output_bytes=100000000)
     validate.add_argument("--netuid", type=int, default=66, help="Subnet netuid to validate.")
     validate.add_argument("--network", help="Optional Bittensor network name or websocket endpoint.")
     validate.add_argument(
@@ -411,6 +411,7 @@ def _resolve_agent_source(raw_value: str, *, cwd: Path) -> SolverAgentSource:
 def _normalize_github_agent_source(raw_value: str) -> tuple[str | None, str, str | None]:
     cleaned = raw_value.strip().rstrip("/")
     pinned_match = _split_repo_commit_ref(cleaned)
+    print("pinned_match", pinned_match)
     if pinned_match is not None:
         repo_path, commit_sha = pinned_match
         return f"https://github.com/{repo_path}.git", "agent", commit_sha
