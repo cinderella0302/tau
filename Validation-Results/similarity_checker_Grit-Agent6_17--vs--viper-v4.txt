@@ -1,0 +1,36 @@
+Grit-Agent6_17 won 18 times, lost 8 times, tied 9 times
+Task task1 won : 158/68; M : 11 vs 120/68; M : 10
+Task task2 won : 104/103; M : 78 vs 104/103; M : 77
+Task task3 lost : 434/480; M : 431 vs 451/480; M : 443
+Task task4 tied : 39/53; M : 11 vs 43/53; M : 11
+Task task5 won : 116/191; M : 87 vs 18/191; M : 18
+Task task6 tied : 267/256; M : 212 vs 268/256; M : 212
+Task task7 won : 554/444; M : 419 vs 170/444; M : 121
+Task task8 won : 532/348; M : 135 vs 0/348; M : 0
+Task task9 tied : 36/53; M : 11 vs 59/53; M : 11
+Task task10 won : 167/196; M : 59 vs 
+Task task11 won : 698/506; M : 61 vs 806/506; M : 46
+Task task12 won : 484/1083; M : 68 vs 531/1083; M : 62
+Task task13 won : 73/101; M : 34 vs 25/101; M : 23
+Task task14 lost : 257/233; M : 22 vs 295/233; M : 24
+Task task15 won : 252/211; M : 143 vs 259/211; M : 138
+Task task16 tied :  vs 0/395; M : 0
+Task task17 lost : 0/52; M : 0 vs 32/52; M : 13
+Task task18 won : 500/283; M : 11 vs 0/283; M : 0
+Task task19 tied : 0/129; M : 0 vs 0/129; M : 0
+Task task20 lost : 0/19; M : 0 vs 5/19; M : 2
+Task task21 lost : 130/60; M : 5 vs 94/60; M : 21
+Task task22 lost : 26/18; M : 4 vs 36/18; M : 5
+Task task23 won : 240/197; M : 47 vs 0/197; M : 0
+Task task24 tied : 0/63; M : 0 vs 0/63; M : 0
+Task task25 won : 45/44; M : 22 vs 33/44; M : 20
+Task task26 lost : 768/27308; M : 371 vs 1831/27308; M : 696
+Task task27 won : 90/94; M : 6 vs 48/94; M : 2
+Task task28 won : 108/137; M : 53 vs 99/137; M : 46
+Task task29 lost : 0/139; M : 0 vs 94/139; M : 34
+Task task30 won : 201/209; M : 8 vs 6/209; M : 6
+Task task31 won : 591/568; M : 226 vs 0/568; M : 0
+Task task32 won : 47/31; M : 11 vs 0/31; M : 0
+Task task33 tied : 17/79; M : 0 vs 0/79; M : 0
+Task task34 tied : 0/288; M : 0 vs 0/288; M : 0
+Task task35 tied : 0/103; M : 0 vs 0/103; M : 0

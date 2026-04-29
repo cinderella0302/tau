@@ -1,0 +1,9 @@
+Grit-Agent21_1 won 1 times, lost 7 times, tied 0 times
+Task task1 lost :  vs 69/68; M : 11
+Task task2 lost : 97/103; M : 74 vs 107/103; M : 82
+Task task3 lost : 0/480; M : 0 vs 524/480; M : 251
+Task task4 lost : 49/53; M : 10 vs 63/53; M : 17
+Task task5 lost : 122/191; M : 48 vs 161/191; M : 82
+Task task6 lost : 256/256; M : 155 vs 344/256; M : 179
+Task task7 lost : 451/444; M : 388 vs 653/444; M : 415
+Task task8 won : 357/348; M : 133 vs 329/348; M : 123

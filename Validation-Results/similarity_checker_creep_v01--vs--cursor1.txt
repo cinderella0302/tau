@@ -1,0 +1,8 @@
+Similarity Checker: creep_v01 vs cursor1
+===================================================
+task5> Changed Lines : 18 vs 191; Matched lines: 18; Similarity Ratio: 0.09424083769633508
+task6> Changed Lines : 414 vs 256; Matched lines: 179; Similarity Ratio: 0.4323671497584541
+task4> Changed Lines : 42 vs 53; Matched lines: 22; Similarity Ratio: 0.41509433962264153
+task3> Changed Lines : 223 vs 480; Matched lines: 219; Similarity Ratio: 0.45435684647302904
+task1> Changed Lines : 91 vs 68; Matched lines: 12; Similarity Ratio: 0.11009174311926606
+task2> Changed Lines : 0 vs 103; Matched lines: 0; Similarity Ratio: 0.0

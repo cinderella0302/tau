@@ -25,6 +25,7 @@ from solver_runner import (
     TIME_LIMIT_EXIT_REASON,
     SolveResult,
     build_solver_prompt,
+    compose_solve_raw_output,
 )
 from task_generation import GeneratedTask
 from workspace import ensure_tree_has_no_symlinks, git_diff
@@ -63,7 +64,7 @@ _CONTAINER_PROXY_PORT = 4318
 _IMAGE_PI_MONO_BASE_DIR = "/opt/pi-mono-base"
 _PROXY_PROVIDER_NAME = "docker-proxy"
 _PROXY_MODEL_NAME = "docker-proxy-model"
-_DEFAULT_OPENROUTER_MODEL = "moonshotai/kimi-k2.5"
+_DEFAULT_OPENROUTER_MODEL = "google/gemini-2.5-flash"
 _SHARED_DOCKER_TEMP_ROOT = Path.home() / ".cache" / "swe-eval"
 
 
@@ -710,14 +711,11 @@ def _build_solver_command(*, use_proxy_bridge: bool) -> str:
 
 
 def _build_solver_raw_output(solver_run: _DockerSolverCommandResult) -> str:
-    parts: list[str] = []
-    if solver_run.parsed_output:
-        parts.append(solver_run.parsed_output.strip())
-    if solver_run.stderr:
-        parts.append(solver_run.stderr.strip())
-    if parts:
-        return "\n\n".join(part for part in parts if part)
-    return solver_run.combined_output
+    return compose_solve_raw_output(
+        parsed=solver_run.parsed_output,
+        stdout=solver_run.stdout,
+        stderr=solver_run.stderr,
+    )
 
 
 def _parse_pi_json_output(raw_output: str) -> tuple[str, str | None, str | None, int | None]:

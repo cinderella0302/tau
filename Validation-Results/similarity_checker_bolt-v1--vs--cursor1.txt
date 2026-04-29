@@ -1,0 +1,8 @@
+Similarity Checker: bolt-v1 vs cursor1
+===================================================
+task5> Changed Lines : 0 vs 191; Matched lines: 0; Similarity Ratio: 0.0
+task6> Changed Lines : 1246 vs 256; Matched lines: 185; Similarity Ratio: 0.14682539682539683
+task4> Changed Lines : 40 vs 53; Matched lines: 11; Similarity Ratio: 0.1506849315068493
+task3> Changed Lines : 450 vs 480; Matched lines: 445; Similarity Ratio: 0.9194214876033058
+task1> Changed Lines : 121 vs 68; Matched lines: 10; Similarity Ratio: 0.07142857142857142
+task2> Changed Lines : 0 vs 103; Matched lines: 0; Similarity Ratio: 0.0

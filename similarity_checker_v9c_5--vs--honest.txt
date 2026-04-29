@@ -1,0 +1,34 @@
+v9c_5 won 17 times, lost 12 times, tied 4 times
+Task task1 tied : 83/68; M : 10 vs 65/68; M : 10
+Task task2 won : 100/103; M : 79 vs 101/103; M : 76
+Task task3 won : 502/480; M : 456 vs 506/480; M : 442
+Task task4 won : 51/53; M : 20 vs 48/53; M : 19
+Task task5 won : 172/191; M : 95 vs 156/191; M : 92
+Task task6 won : 336/256; M : 199 vs 256/256; M : 191
+Task task7 won : 537/444; M : 419 vs 449/444; M : 402
+Task task8 lost : 353/348; M : 126 vs 358/348; M : 134
+Task task9 lost : 56/53; M : 5 vs 85/53; M : 19
+Task task10 won : 182/196; M : 42 vs 90/196; M : 25
+Task task11 lost : 834/506; M : 26 vs 692/506; M : 41
+Task task12 won : 1266/1083; M : 72 vs 838/1083; M : 39
+Task task13 lost : 14/101; M : 14 vs 27/101; M : 27
+Task task14 won : 293/233; M : 43 vs 
+Task task15 lost : 261/211; M : 145 vs 312/211; M : 148
+Task task16 lost : 249/395; M : 26 vs 324/395; M : 31
+Task task17 won : 72/52; M : 11 vs 24/52; M : 9
+Task task18 won : 152/103; M : 46 vs 201/103; M : 36
+Task task19 won : 362/129; M : 10 vs 6/129; M : 0
+Task task20 tied : 26/19; M : 9 vs 17/19; M : 9
+Task task21 tied : 275/60; M : 20 vs 131/60; M : 20
+Task task22 won : 50/18; M : 6 vs 17/18; M : 4
+Task task23 won : 166/197; M : 36 vs 81/197; M : 28
+Task task24 won : 271/63; M : 9 vs 27/63; M : 6
+Task task25 lost : 1897/44; M : 16 vs 47/44; M : 17
+Task task26 lost : 323/288; M : 0 vs 814/288; M : 43
+Task task27 lost : 117/94; M : 5 vs 204/94; M : 26
+Task task28 won : 102/137; M : 47 vs 144/137; M : 45
+Task task29 lost : 211/139; M : 32 vs 78/139; M : 34
+Task task30 tied : 209/209; M : 8 vs 8/209; M : 8
+Task task31 won : 824/568; M : 111 vs 791/568; M : 98
+Task task32 lost : 57/31; M : 8 vs 44/31; M : 16
+Task task33 lost : 101/79; M : 9 vs 358/79; M : 16

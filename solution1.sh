@@ -1,11 +1,4 @@
-# seq 1 20 | xargs -I{} -P 3 bash -c '
-#   echo "===== task{} (grit) ====="
-# #   tau solve --task task{} --solution viper_v1_3 --agent ./viper-agent
-#   tau solve --task task{} --solution cursor --agent cursor
-# #   echo "===== task{} (ac2i) ====="
-# #   tau solve --task task{} --solution ac2i_v1_3 --agent ./tau-ac2i_v1
-# '
-
-for i in {1..20}; do
-  tau solve --task task$i --solution g6 --agent ./Grit-Agent6
+for i in {17..33}; do
+  tau solve --task task$i --solution Grit-Agent34_claude --agent ./Grit-Agent34
+  tau compare --task task$i --solutions Grit-Agent34_claude cursor1
 done

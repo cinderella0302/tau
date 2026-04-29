@@ -7,6 +7,7 @@ from urllib.parse import urlparse
 
 from config import RunConfig, SolverAgentSource
 from pipeline import (
+    compare_solution_to_reference_run,
     compare_task_run,
     delete_task_run,
     evaluate_task_run,
@@ -75,9 +76,18 @@ def build_parser() -> argparse.ArgumentParser:
     compare.add_argument("--task", required=True, help="Existing generated task name.")
     compare.add_argument(
         "--solutions",
-        required=True,
-        nargs="+",
-        help="Exactly two solution names to compare. Supports '--solutions A B' and '--solutions A,B'.",
+        nargs="*",
+        default=None,
+        help="Exactly two solution names (e.g. agent vs cursor1). Omit when using --vs-reference.",
+    )
+    compare.add_argument(
+        "--solution",
+        help="Single solution name; use with --vs-reference to compare against the task reference tree.",
+    )
+    compare.add_argument(
+        "--vs-reference",
+        action="store_true",
+        help="Compare --solution to task/task/reference (same metrics as pairwise compare; writes …/comparisons/<solution>--vs--reference/compare.json).",
     )
 
     delete = subparsers.add_parser("delete", help="Delete saved task workspaces and related artifacts.")
@@ -158,11 +168,24 @@ def main() -> None:
             print(result.eval_root)
             return
         if args.command == "compare":
-            result = compare_task_run(
-                task_name=args.task,
-                solution_names=_normalize_compare_solution_names(args.solutions),
-                config=_build_compare_config(args),
-            )
+            if getattr(args, "vs_reference", False):
+                if not args.solution:
+                    parser.error("compare --vs-reference requires --solution <name>")
+                if args.solutions:
+                    parser.error("compare --vs-reference cannot be combined with --solutions")
+                result = compare_solution_to_reference_run(
+                    task_name=args.task,
+                    solution_name=args.solution.strip(),
+                    config=_build_compare_config(args),
+                )
+            else:
+                if not args.solutions:
+                    parser.error("compare requires --solutions A B or --solution X --vs-reference")
+                result = compare_task_run(
+                    task_name=args.task,
+                    solution_names=_normalize_compare_solution_names(args.solutions),
+                    config=_build_compare_config(args),
+                )
             print(
                 f"compared {result.task_name}/{result.comparison_name}: "
                 f"{result.repo}@{result.commit_sha[:12]} -> "

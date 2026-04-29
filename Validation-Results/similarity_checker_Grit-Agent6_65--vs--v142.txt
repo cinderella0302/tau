@@ -1,0 +1,9 @@
+Grit-Agent6_65 won 3 times, lost 5 times, tied 0 times
+Task task1 lost : 85/68; M : 10 vs 90/68; M : 11
+Task task2 won : 80/103; M : 56 vs 0/103; M : 0
+Task task3 lost : 525/480; M : 435 vs 703/480; M : 463
+Task task4 lost : 83/53; M : 16 vs 96/53; M : 23
+Task task5 won : 180/191; M : 74 vs 0/191; M : 0
+Task task6 won : 194/256; M : 144 vs 126/256; M : 92
+Task task7 lost : 458/444; M : 372 vs 488/444; M : 414
+Task task8 lost : 345/348; M : 118 vs 374/348; M : 129

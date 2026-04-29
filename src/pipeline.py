@@ -17,6 +17,7 @@ from task_generation import generate_task_description
 from workspace import (
     delete_all_task_workspaces,
     derive_compare_name,
+    derive_reference_compare_name,
     delete_task_workspace,
     derive_eval_name,
     load_commit_candidate,
@@ -336,6 +337,49 @@ def compare_task_run(*, task_name: str, solution_names: list[str], config: RunCo
             "task_name": task_name,
             "comparison_name": comparison_name,
             "solutions": solution_names,
+            "repo_full_name": candidate.repo_full_name,
+            "commit_sha": candidate.commit_sha,
+            "result": compare_result.to_dict(),
+        },
+    )
+    return CompareStageResult(
+        task_name=task_name,
+        comparison_name=comparison_name,
+        repo=candidate.repo_full_name,
+        commit_sha=candidate.commit_sha,
+        comparison_root=str(compare_paths.root),
+        matched_changed_lines=compare_result.matched_changed_lines,
+        scored_positions=compare_result.scored_positions,
+        similarity_ratio=compare_result.similarity_ratio,
+        total_changed_lines_a=compare_result.total_changed_lines_a,
+        total_changed_lines_b=compare_result.total_changed_lines_b,
+    )
+
+
+def compare_solution_to_reference_run(
+    *, task_name: str, solution_name: str, config: RunConfig
+) -> CompareStageResult:
+    """Compare one saved solution tree to the task's reference checkout (same metric as two-solution compare)."""
+    _setup_logging(debug=config.debug)
+    task_paths = resolve_task_paths(config.tasks_root, task_name)
+    candidate = load_commit_candidate(task_paths)
+    solution_paths = resolve_solution_paths(task_paths, solution_name)
+    if not task_paths.reference_dir.is_dir():
+        raise FileNotFoundError(f"reference tree is missing at {task_paths.reference_dir}")
+    comparison_name = derive_reference_compare_name(solution_name)
+    compare_paths = prepare_compare_workspace(task_paths, comparison_name)
+    compare_result = compare_solution_repos(
+        original_dir=task_paths.original_dir,
+        repo_a_dir=solution_paths.repo_dir,
+        repo_b_dir=task_paths.reference_dir,
+    )
+    write_json(
+        compare_paths.compare_json_path,
+        {
+            "stage": "compare",
+            "task_name": task_name,
+            "comparison_name": comparison_name,
+            "solutions": [solution_name, "reference"],
             "repo_full_name": candidate.repo_full_name,
             "commit_sha": candidate.commit_sha,
             "result": compare_result.to_dict(),

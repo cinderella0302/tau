@@ -237,6 +237,12 @@ def derive_compare_name(solution_names: list[str]) -> str:
     return validate_name(f"{normalized[0]}--vs--{normalized[1]}", label="comparison")
 
 
+def derive_reference_compare_name(solution_name: str) -> str:
+    """Folder/compare.json name for solution vs mined reference tree (same scoring as agent pairwise)."""
+    normalized = validate_solution_name(solution_name)
+    return validate_name(f"{normalized}--vs--reference", label="comparison")
+
+
 def prepare_eval_workspace(task_paths: TaskPaths, eval_name: str) -> EvalPaths:
     eval_paths = build_eval_paths(task_paths, eval_name)
     if eval_paths.root.exists():

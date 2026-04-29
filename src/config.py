@@ -67,7 +67,7 @@ class RunConfig:
     docker_solver_tmp_size: str = "128m"
     docker_solver_workdir_size: str = "2g"
     docker_solver_nofile_limit: int = 4096
-    docker_solver_max_output_bytes: int = 1_000_000
+    docker_solver_max_output_bytes: int = 1_000_000_00
     docker_solver_drop_caps: bool = True
     docker_solver_no_new_privileges: bool = True
     docker_solver_read_only_rootfs: bool = True

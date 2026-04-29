@@ -21,6 +21,26 @@ SANDBOX_VIOLATION_EXIT_REASON = "sandbox_violation"
 SOLVER_ERROR_EXIT_REASON = "solver_error"
 
 
+def compose_solve_raw_output(
+    *,
+    parsed: str | None = None,
+    stdout: str | None = None,
+    stderr: str | None = None,
+) -> str:
+    """Combine parsed assistant text with full process streams so logs and errors are not dropped."""
+    blocks: list[str] = []
+    po = (parsed or "").strip()
+    out = (stdout or "").strip()
+    err = (stderr or "").strip()
+    if po:
+        blocks.append("[assistant / parsed output]\n" + po)
+    if out:
+        blocks.append("[full stdout]\n" + out)
+    if err:
+        blocks.append("[full stderr]\n" + err)
+    return "\n\n".join(blocks) if blocks else ""
+
+
 @dataclass(slots=True)
 class SolveResult:
     success: bool
@@ -88,9 +108,12 @@ def solve_task(
         solve_budget=SolveBudget.from_config(config),
     )
 
-    raw_output, parsed_total_tokens, tool_calls = _parse_claude_json_output(result.stdout)
-    if not raw_output:
-        raw_output = result.combined_output
+    parsed_text, parsed_total_tokens, tool_calls = _parse_claude_json_output(result.stdout)
+    raw_output = compose_solve_raw_output(
+        parsed=parsed_text or None,
+        stdout=result.stdout,
+        stderr=result.stderr,
+    )
     exit_reason = _resolve_exit_reason(result)
     success = result.returncode == 0 and exit_reason == COMPLETED_EXIT_REASON
     if not raw_output.strip() and success:
@@ -148,9 +171,12 @@ def solve_task_claw(
         solve_budget=SolveBudget.from_config(config),
     )
 
-    raw_output, parsed_total_tokens, tool_calls = _parse_claude_json_output(result.stdout)
-    if not raw_output:
-        raw_output = result.combined_output
+    parsed_text, parsed_total_tokens, tool_calls = _parse_claude_json_output(result.stdout)
+    raw_output = compose_solve_raw_output(
+        parsed=parsed_text or None,
+        stdout=result.stdout,
+        stderr=result.stderr,
+    )
     exit_reason = _resolve_exit_reason(result)
     success = result.returncode == 0 and exit_reason == COMPLETED_EXIT_REASON
     if not raw_output.strip() and success:

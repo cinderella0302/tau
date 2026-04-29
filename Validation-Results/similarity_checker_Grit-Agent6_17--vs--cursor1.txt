@@ -1,0 +1,35 @@
+Similarity Checker: Grit-Agent6_17 vs cursor1
+===================================================
+task1> Changed Lines : 158 vs 68; Matched lines: 11; Similarity Ratio: 0.06962025316455696
+task2> Changed Lines : 104 vs 103; Matched lines: 78; Similarity Ratio: 0.75
+task3> Changed Lines : 434 vs 480; Matched lines: 431; Similarity Ratio: 0.8979166666666667
+task4> Changed Lines : 39 vs 53; Matched lines: 11; Similarity Ratio: 0.15492957746478872
+task5> Changed Lines : 116 vs 191; Matched lines: 87; Similarity Ratio: 0.45549738219895286
+task6> Changed Lines : 267 vs 256; Matched lines: 212; Similarity Ratio: 0.7940074906367042
+task7> Changed Lines : 554 vs 444; Matched lines: 419; Similarity Ratio: 0.7549549549549549
+task8> Changed Lines : 532 vs 348; Matched lines: 135; Similarity Ratio: 0.25375939849624063
+task9> Changed Lines : 36 vs 53; Matched lines: 11; Similarity Ratio: 0.15942028985507245
+task10> Changed Lines : 167 vs 196; Matched lines: 59; Similarity Ratio: 0.24081632653061225
+task11> Changed Lines : 698 vs 506; Matched lines: 61; Similarity Ratio: 0.07367149758454106
+task12> Changed Lines : 484 vs 1083; Matched lines: 68; Similarity Ratio: 0.052672347017815646
+task13> Changed Lines : 73 vs 101; Matched lines: 34; Similarity Ratio: 0.33663366336633666
+task14> Changed Lines : 257 vs 233; Matched lines: 22; Similarity Ratio: 0.07236842105263158
+task15> Changed Lines : 252 vs 211; Matched lines: 143; Similarity Ratio: 0.5674603174603174
+task17> Changed Lines : 0 vs 52; Matched lines: 0; Similarity Ratio: 0.0
+task18> Changed Lines : 500 vs 283; Matched lines: 11; Similarity Ratio: 0.022
+task19> Changed Lines : 0 vs 129; Matched lines: 0; Similarity Ratio: 0.0
+task20> Changed Lines : 0 vs 19; Matched lines: 0; Similarity Ratio: 0.0
+task21> Changed Lines : 130 vs 60; Matched lines: 5; Similarity Ratio: 0.03787878787878788
+task22> Changed Lines : 26 vs 18; Matched lines: 4; Similarity Ratio: 0.15384615384615385
+task23> Changed Lines : 240 vs 197; Matched lines: 47; Similarity Ratio: 0.19583333333333333
+task24> Changed Lines : 0 vs 63; Matched lines: 0; Similarity Ratio: 0.0
+task25> Changed Lines : 45 vs 44; Matched lines: 22; Similarity Ratio: 0.44
+task26> Changed Lines : 768 vs 27308; Matched lines: 371; Similarity Ratio: 0.013582778062532035
+task27> Changed Lines : 90 vs 94; Matched lines: 6; Similarity Ratio: 0.04
+task28> Changed Lines : 108 vs 137; Matched lines: 53; Similarity Ratio: 0.36551724137931035
+task29> Changed Lines : 0 vs 139; Matched lines: 0; Similarity Ratio: 0.0
+task30> Changed Lines : 201 vs 209; Matched lines: 8; Similarity Ratio: 0.01990049751243781
+task31> Changed Lines : 591 vs 568; Matched lines: 226; Similarity Ratio: 0.3553459119496855
+task32> Changed Lines : 47 vs 31; Matched lines: 11; Similarity Ratio: 0.21568627450980393
+task33> Changed Lines : 17 vs 79; Matched lines: 0; Similarity Ratio: 0.0
+task34> Changed Lines : 0 vs 288; Matched lines: 0; Similarity Ratio: 0.0
